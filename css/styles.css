@@ -583,6 +583,10 @@ img {
   transition: color var(--transition-base);
 }
 
+.contacts__button:last-child {
+  border-bottom: 1px solid rgba(41, 38, 34, 0.25);
+}
+
 .contacts__map {
   display: flex;
   flex-direction: column;

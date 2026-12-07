@@ -577,7 +577,8 @@ img {
   transition: transform var(--transition-base), color var(--transition-base);
 }
 
-.contacts__button span:last-child {
+.contacts__button span:last-child,
+.contacts__button svg {
   color: var(--color-dark);
   transition: color var(--transition-base);
 }
@@ -616,6 +617,12 @@ img {
 
 .contacts__map-link:hover {
   color: var(--color-mocha);
+}
+
+.contacts__map-link svg {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.25rem;
 }
 
 /* ==========================================================================
@@ -760,6 +767,12 @@ img {
   color: var(--color-taupe);
 }
 
+.footer__back-to-top svg {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.25rem;
+}
+
 /* ==========================================================================
    Scroll Reveal & Hover States
    ========================================================================== */
@@ -818,7 +831,8 @@ img {
   }
 
   .contacts__button:hover,
-  .contacts__button:hover span:last-child {
+  .contacts__button:hover span:last-child,
+  .contacts__button:hover svg {
     color: var(--color-taupe);
   }
 }
@@ -993,8 +1007,8 @@ img {
 
   .contacts__column--left {
     order: 2;
-    text-align: center;
-    align-items: center;
+    text-align: left;
+    align-items: flex-start;
   }
 
   .contacts__column--right {
